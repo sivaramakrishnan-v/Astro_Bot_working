@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Birth Details Chat</title>
+    <link rel="stylesheet" href="/static/chat.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="app__header">
+        <h1>Astro Chat</h1>
+        <button id="resetBtn" title="Reset conversation">Reset</button>
+      </header>
+
+      <main class="chat" id="chat"></main>
+
+      <form class="composer" id="composer">
+        <input
+          type="text"
+          id="messageInput"
+          placeholder="Type your message..."
+          autocomplete="off"
+          required
+        />
+        <div id="suggestions" class="suggestions" hidden></div>
+        <button type="submit">Send</button>
+      </form>
+    </div>
+
+    <script src="/static/chat.js"></script>
+  </body>
+  </html>
